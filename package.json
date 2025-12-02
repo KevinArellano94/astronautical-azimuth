@@ -11,6 +11,6 @@
   },
   "dependencies": {
     "@astrojs/netlify": "^4.1.0",
-    "astro": "^4.1.0"
+    "astro": "^4.16.19"
   }
 }
